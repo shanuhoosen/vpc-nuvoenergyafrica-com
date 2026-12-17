@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b1d2e">
+<title>Page not found | Nuvo Energy Africa | Powering Our Africa · Solar PV & battery storage EPC</title>
+<link rel="icon" href="https://www.google.com/s2/favicons?domain=nuvoenergyafrica.com&sz=64">
+<meta name="claude:search" content="Website redesign preview for Nuvo Energy Africa, a solar PV and battery storage contractor. Visitors see solutions, flagship projects, client testimonials and financing options, and send an enquiry. Deep navy with an electric green accent and hexagon motif.">
+<meta name="description" content="Nuvo Energy Africa delivers utility-scale and commercial & industrial solar PV and battery energy storage: design, EPC, PV-genset integration, mounting, O&M and financing through PPAs and lease-to-own. 120+ MWp installed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { primary:{DEFAULT:'#2fd37e',50:'#eafbf2',100:'#ccf5df',200:'#9aebc0',300:'#66e0a0',400:'#45d88d',500:'#2fd37e',600:'#20ad65',700:'#1a8650',800:'#145f39',900:'#0c3a23'}, navy:{DEFAULT:'#0b1d2e',900:'#07131f',800:'#0b1d2e',700:'#12293f',600:'#1b3752'}, ice:'#f2f6f9' },
+  fontFamily: { display: ['Outfit','system-ui','sans-serif'], sans: ['Inter','system-ui','sans-serif'] }
+} } }
+</script>
+<style>
+  body { font-family:'Inter',system-ui,sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip; }
+  h1,h2,h3,h4,.font-display { font-family:'Outfit',system-ui,sans-serif; letter-spacing:-.015em; }
+  @keyframes fadeUp { from { opacity:0; transform:translateY(40px) } to { opacity:1; transform:none } }
+  .fade-up { animation:fadeUp .9s cubic-bezier(.22,1,.36,1) both }
+  .d1 { animation-delay:.1s } .d2 { animation-delay:.25s } .d3 { animation-delay:.4s } .d4 { animation-delay:.55s }
+  .reveal { opacity:0; transform:translateY(32px); transition:opacity .9s cubic-bezier(.22,1,.36,1), transform .9s cubic-bezier(.22,1,.36,1) }
+  .reveal.in { opacity:1; transform:none }
+  .r2 { transition-delay:.1s } .r3 { transition-delay:.2s } .r4 { transition-delay:.3s }
+  .glass { background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.16); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px) }
+  .hero-bg { background-size:cover; background-position:center; background-attachment:fixed }
+  @media (max-width:768px) { .hero-bg { background-attachment:scroll } }
+  .lift { transition:transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s }
+  .lift:hover { transform:translateY(-6px); box-shadow:0 24px 48px -20px rgba(0,0,0,.25) }
+  .lift:hover .ico { transform:scale(1.08) rotate(-3deg) }
+  .ico { transition:transform .35s }
+  .btn { transition:transform .2s, box-shadow .2s, background-color .2s }
+  .btn:hover { transform:translateY(-2px) }
+  #nav { transition:background-color .3s, padding .3s, box-shadow .3s }
+  #nav.scrolled { box-shadow:0 8px 30px -12px rgba(0,0,0,.35); backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px) }
+  .nav-link { position:relative; font-weight:500; font-size:.95rem; opacity:.88 }
+  .nav-link:hover { opacity:1 }
+  .nav-link::after { content:''; position:absolute; left:0; bottom:-6px; height:2px; width:0; background:currentColor; transition:width .3s }
+  .nav-link:hover::after { width:100% }
+  input,textarea,select { font-size:16px }
+  :focus-visible { outline:3px solid #2fd37e; outline-offset:2px }
+  @media (prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important } .reveal { opacity:1; transform:none } }
+
+  .hero-bg { background-image:url('./assets/svc-renewables-a.jpg') }
+  .hero-ov { background:linear-gradient(105deg,rgba(7,19,31,.97) 0%,rgba(11,29,46,.86) 50%,rgba(11,29,46,.4) 100%) }
+  .hexes { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cpath d='M28 66 0 50V18L28 2l28 16v32zm0 32V66M0 18 28 34 56 18M28 34v32' fill='none' stroke='%23ffffff' stroke-opacity='.05'/%3E%3C/svg%3E") }
+  .hex { clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%) }
+
+
+  /* --- house rules --- */
+  .hero-bg,.parallax-band { background-attachment:scroll!important; background-size:cover; background-position:center; will-change:transform }
+  .hero-bg { top:-18%!important; bottom:-18%!important }
+  .parallax-band { top:-30%!important; bottom:-30%!important }
+  .hero-fade { height:110px; pointer-events:none; background:linear-gradient(to bottom,transparent,#ffffff) }
+  .scroll-cue { width:26px; height:42px; border:2px solid rgba(255,255,255,.6); border-radius:14px; display:flex; justify-content:center; padding-top:7px }
+  .scroll-cue span { width:4px; height:8px; border-radius:2px; background:#fff; animation:cue 1.8s infinite }
+  @keyframes cue { 0%{transform:translateY(0);opacity:1} 80%{transform:translateY(14px);opacity:0} 100%{opacity:0} }
+  .section-badge { display:inline-flex; align-items:center; gap:.5rem; background:color-mix(in srgb,#2fd37e 10%,#fff); color:color-mix(in srgb,#2fd37e 75%,#000); border:1px solid color-mix(in srgb,#2fd37e 28%,#fff); font-size:.75rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:.42rem 1rem; border-radius:50px }
+  .text-white .section-badge, .on-dark .section-badge { background:color-mix(in srgb,#66e0a0 14%,transparent); color:#66e0a0; border-color:color-mix(in srgb,#66e0a0 35%,transparent) }
+  .accent-divider { width:48px; height:3px; border-radius:4px; margin-top:1.25rem; background:linear-gradient(90deg,#2fd37e,#20ad65) }
+  .text-center .accent-divider { margin-inline:auto }
+  .btn-glow { box-shadow:0 4px 20px color-mix(in srgb,#2fd37e 40%,transparent) }
+  #to-top { position:fixed; right:24px; bottom:148px; z-index:999; width:44px; height:44px; border-radius:50%; background:#0b1d2e; color:#fff; display:grid; place-items:center; opacity:0; pointer-events:none; transform:translateY(12px); transition:opacity .3s, transform .3s; box-shadow:0 6px 20px rgba(0,0,0,.25) }
+  #to-top.show { opacity:1; pointer-events:auto; transform:none }
+  #wa-float { position:fixed; left:20px; bottom:20px; width:56px; height:56px; border-radius:50%; background:#25D366; color:#fff; display:grid; place-items:center; font-size:28px; z-index:998; box-shadow:0 4px 20px rgba(37,211,102,.45); transition:transform .25s }
+  #wa-float:hover { transform:translateY(-3px) scale(1.04) }
+  #chatbot-btn { position:fixed; bottom:20px; right:20px; width:60px; height:60px; border-radius:50%; display:grid; place-items:center; background:#0b1d2e; color:#fff; border:2px solid #2fd37e; font-size:24px; z-index:1000; box-shadow:0 4px 18px rgba(0,0,0,.3); transition:transform .3s }
+  #chatbot-btn:hover { transform:scale(1.08) }
+  #chatbot-label { position:fixed; bottom:90px; right:20px; background:#2fd37e; color:#0b1d2e; font-weight:700; font-size:13px; padding:8px 16px; border-radius:20px; cursor:pointer; z-index:1000; box-shadow:0 4px 14px rgba(0,0,0,.25) }
+  #chatbot-window { position:fixed; bottom:94px; right:12px; width:min(360px,calc(100vw - 24px)); max-height:min(500px,calc(100dvh - 130px)); background:#fff; border-radius:16px; box-shadow:0 10px 40px rgba(0,0,0,.2); z-index:1001; display:none; flex-direction:column; overflow:hidden; border:1px solid #e2e8f0; color:#334155; font-size:14px }
+  #chatbot-window.open { display:flex }
+  #chat-header { background:#0b1d2e; color:#fff; padding:14px 16px; display:flex; justify-content:space-between; align-items:center }
+  #chat-messages { flex:1; overflow-y:auto; padding:14px; min-height:160px }
+  .chat-msg { max-width:85%; padding:10px 14px; border-radius:14px; margin-bottom:8px; line-height:1.5 }
+  .chat-bot { background:#f1f5f9; border-bottom-left-radius:4px }
+  .chat-user { background:#2fd37e; color:#0b1d2e; margin-left:auto; border-bottom-right-radius:4px }
+  .chat-bot a { color:#1a8650; text-decoration:underline }
+  #chat-quick { border-top:1px solid #f1f5f9; padding:8px 12px; display:flex; flex-wrap:wrap; gap:6px }
+  .chat-chip { padding:6px 11px; border:1px solid #e2e8f0; border-radius:20px; font-size:12px; background:#fff }
+  .chat-chip:hover { background:#2fd37e; color:#0b1d2e; border-color:#2fd37e }
+  #chat-input-row { display:flex; border-top:1px solid #e2e8f0 }
+  #chat-input { flex:1; border:0; padding:12px 14px; outline:none; color:#0f172a }
+  #chat-send { background:#2fd37e; color:#0b1d2e; padding:0 18px }
+  body.chat-open #to-top, body.chat-open #chatbot-label { visibility:hidden }
+  .on-brand { color:#0b1d2e!important }
+  .hp { position:absolute!important; left:-9999px!important; width:1px; height:1px; overflow:hidden }
+
+  .dash-flow, .flow-dash { animation:dashmove 1.4s linear infinite }
+  .flow-dash { stroke-dasharray:6 8 }
+  @keyframes dashmove { to { stroke-dashoffset:-14 } }
+  .spin-slow { animation:spin 80s linear infinite } @keyframes spin { to { transform:rotate(360deg) } }
+  .pulse-ring { animation:pring 2.8s infinite }
+  @keyframes pring { 0%{box-shadow:0 0 0 0 rgba(255,255,255,.35)} 70%{box-shadow:0 0 0 18px rgba(255,255,255,0)} 100%{box-shadow:0 0 0 0 rgba(255,255,255,0)} }
+  .hex { clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%) }
+  @media (min-width:768px) { .flow-grid { grid-template-columns:var(--cols) } }
+  .flow-grid > div { color:inherit }
+</style>
+</head>
+<body class="bg-white text-navy-800">
+
+<header id="nav" class="fixed inset-x-0 top-0 z-50 py-5 text-white">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between gap-6">
+    <a href="./#top" class="flex items-center gap-3 shrink-0" aria-label="Nuvo Energy Africa home"><svg viewBox="0 0 100 100" class="w-10 h-10" aria-hidden="true"><path d="M50 3 93 27v46L50 97 7 73V27z" fill="#2fd37e"/><path d="M34 70V32l32 36V30" stroke="#0b1d2e" stroke-width="9" fill="none" stroke-linejoin="round"/></svg><span class="leading-tight"><span class="block font-display font-bold text-lg tracking-wide">NUVO ENERGY</span><span class="block text-[11px] text-primary-300 tracking-wide">Powering Our Africa</span></span></a>
+    <nav class="hidden lg:flex items-center gap-8"><a href="./#about" class="nav-link">About</a><a href="./#solutions" class="nav-link">Solutions</a><a href="./#projects" class="nav-link">Projects</a><a href="./#financing" class="nav-link">Financing</a><a href="./#contact" class="nav-link">Contact</a></nav>
+    <div class="flex items-center gap-3">
+      <a href="./#contact" class="btn hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full font-semibold text-sm bg-primary-500 hover:bg-primary-400 text-navy-900">Talk to an engineer</a>
+      <button id="menuBtn" class="lg:hidden w-11 h-11 rounded-full grid place-items-center glass" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="lg:hidden hidden px-6 pb-6 pt-2 bg-navy-900/95 text-white"><a href="./#about" class="block py-3 text-lg border-b border-white/10">About</a><a href="./#solutions" class="block py-3 text-lg border-b border-white/10">Solutions</a><a href="./#projects" class="block py-3 text-lg border-b border-white/10">Projects</a><a href="./#financing" class="block py-3 text-lg border-b border-white/10">Financing</a><a href="./#contact" class="block py-3 text-lg border-b border-white/10">Contact</a>
+    <a href="./#contact" class="mt-5 inline-flex px-6 py-3 rounded-full font-semibold bg-primary-500 hover:bg-primary-400 text-navy-900">Talk to an engineer</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="relative min-h-[80svh] flex items-center bg-slate-900 text-white overflow-hidden">
+  <div class="relative max-w-3xl mx-auto px-5 pt-32 pb-20 text-center">
+    <p class="font-display text-8xl font-bold" style="color:#2fd37e">404</p>
+    <h1 class="mt-4 font-display text-4xl font-bold">This page has moved or doesn't exist</h1>
+    <p class="mt-4 text-white/70 text-lg">Head back to the home page to find what you're looking for.</p>
+    <a href="./" class="btn mt-8 inline-flex px-8 py-4 rounded-full bg-primary-500 hover:bg-primary-400 on-brand font-semibold">Back to home</a>
+  </div>
+</section></main>
+
+<footer class="bg-navy-900 text-white/60 py-12">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid md:grid-cols-3 gap-8">
+    <div><p class="font-display font-bold text-white text-xl tracking-wide">NUVO ENERGY AFRICA</p><p class="mt-2">Utility-scale and C&amp;I solar PV and battery storage. Scalable, bankable projects.</p></div>
+    <div><p class="text-white font-semibold mb-2">Contact</p><a href="tel:+27872552376" class="block hover:text-white">+27 87 255 2376</a><a href="mailto:info@nuvoenergyafrica.com" class="block hover:text-white">info@nuvoenergyafrica.com</a></div>
+    <div><p class="text-white font-semibold mb-3">Follow</p><div class="flex gap-3">
+      <a href="https://www.linkedin.com/company/nuvo-energy-africa/" aria-label="LinkedIn" class="w-11 h-11 rounded-full grid place-items-center bg-white/10 hover:bg-primary-500 hover:text-navy-900"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://www.facebook.com/NuvoEnergyAfrica" aria-label="Facebook" class="w-11 h-11 rounded-full grid place-items-center bg-white/10 hover:bg-primary-500 hover:text-navy-900"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/nuvoenergyafrica/" aria-label="Instagram" class="w-11 h-11 rounded-full grid place-items-center bg-white/10 hover:bg-primary-500 hover:text-navy-900"><i class="fa-brands fa-instagram"></i></a></div></div>
+  </div>
+  <p class="max-w-7xl mx-auto px-5 lg:px-8 mt-10 pt-6 border-t border-white/10 text-sm">© 2026 Nuvo Energy Africa. All rights reserved. <span class="opacity-70">· Website by <a href="https://vantagepc.co.za" class="underline hover:opacity-100">Vantage Point Consulting</a></span></p>
+</footer>
+
+<script>
+window.__t0 = Date.now();
+{
+  const nav = document.getElementById('nav');
+  const solid = ['bg-navy-900/95'];
+  const onScroll = () => { const s = window.scrollY > 40; nav.classList.toggle('scrolled', s); nav.classList.toggle('py-5', !s); nav.classList.toggle('py-3', s); solid.forEach(k => nav.classList.toggle(k, s)); };
+  addEventListener('scroll', onScroll, { passive:true }); onScroll();
+  const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+  btn.addEventListener('click', () => { const open = menu.classList.toggle('hidden') === false; btn.setAttribute('aria-expanded', open); solid.forEach(k => nav.classList.add(k)); });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold:.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, dec = (el.dataset.count.split('.')[1] || '').length;
+    const run = new IntersectionObserver(([e]) => { if (!e.isIntersecting) return; run.disconnect(); const t0 = performance.now();
+      const step = t => { const p = Math.min(1, (t - t0) / 1600); el.textContent = (end * (1 - Math.pow(1 - p, 3))).toLocaleString('en-US', { minimumFractionDigits:dec, maximumFractionDigits:dec }); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step); }); run.observe(el); });
+  const form = document.getElementById('contactForm');
+  if (form) form.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = new FormData(form), to = form.dataset.to;
+    if (f.get('website') || Date.now() - window.__t0 < 3000) return;  // honeypot + time check
+    const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone') || ''}\n\n${f.get('message')}`;
+    const href = `mailto:${to}?subject=${encodeURIComponent('Website enquiry from ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
+    const note = document.getElementById('formNote');
+    note.innerHTML = `Thanks, ${String(f.get('name')).replace(/[<>&"]/g,'')}. Your email app should open with the message ready to send. If it doesn't, write to <a class="underline" href="${href}">${to}</a>.`;
+    note.classList.remove('hidden');
+    try { location.href = href; } catch (_) {}
+  });
+}
+</script>
+
+<svg width="0" height="0" class="absolute" aria-hidden="true"><defs><linearGradient id="ringgrad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#66e0a0"/><stop offset="1" stop-color="#2fd37e"/></linearGradient></defs></svg>
+<script>{ const ro = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.style.transition = 'stroke-dashoffset 1.8s cubic-bezier(.22,1,.36,1)'; e.target.style.strokeDashoffset = 0; ro.unobserve(e.target); } }), { threshold:.4 }); document.querySelectorAll('.ring-val').forEach(r => ro.observe(r)); }</script>
+
+
+<button id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+<div id="chatbot-label" role="button" tabindex="0">Chat to us</div>
+<button id="chatbot-btn" aria-label="Chat with Nuvo Energy Africa"><i class="fa-solid fa-comment-dots" id="chat-ico"></i></button>
+<div id="chatbot-window" role="dialog" aria-label="Chat">
+  <div id="chat-header"><div><p class="font-semibold"><span class="inline-block w-2 h-2 rounded-full bg-green-400 mr-2"></span>Nuvo Energy Africa</p><p class="text-xs opacity-80">Instant answers about our services</p></div><button id="chat-close" aria-label="Close chat" class="w-9 h-9 grid place-items-center"><i class="fa-solid fa-xmark"></i></button></div>
+  <div id="chat-messages"><div class="chat-msg chat-bot">Hello! Ask me about Nuvo's solar PV, battery storage, genset integration, projects or financing options.</div></div>
+  <div id="chat-quick"><button class="chat-chip" data-q="What solutions do you offer?">Solutions</button><button class="chat-chip" data-q="What projects have you done?">Projects</button><button class="chat-chip" data-q="Do you offer financing?">Financing</button><button class="chat-chip" data-q="How do I contact you?">Contact</button></div>
+  <div id="chat-input-row"><input id="chat-input" type="text" placeholder="Type your question..." aria-label="Your question"><button id="chat-send" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button></div>
+</div>
+<script>
+{
+  // Parallax that also moves on phones (background-attachment:fixed does nothing on iOS/Android).
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hero = document.querySelector('.hero-bg'), bands = [...document.querySelectorAll('.parallax-band')];
+  const px = () => {
+    if (still) return;
+    const y = scrollY, vh = innerHeight;
+    if (hero && y < vh * 1.5) hero.style.transform = `translate3d(0,${y * 0.35}px,0)`;
+    bands.forEach(b => { const r = b.parentElement.getBoundingClientRect(); if (r.bottom > 0 && r.top < vh) b.style.transform = `translate3d(0,${(r.top + r.height / 2 - vh / 2) * -0.25}px,0)`; });
+  };
+  addEventListener('scroll', () => requestAnimationFrame(px), { passive:true }); px();
+  const top = document.getElementById('to-top');
+  addEventListener('scroll', () => top.classList.toggle('show', scrollY > 600), { passive:true });
+  top.addEventListener('click', () => scrollTo({ top:0, behavior:'smooth' }));
+  // Chatbot: keyword knowledge base built only from the client's own published content.
+  const KB = [{"k": ["solution", "solutions", "service", "services", "offer", "do", "epc"], "a": "We deliver grid-tie solar PV, battery energy storage (BESS), PV-genset integration and mounting solutions, with design, installation, O&M and financing."}, {"k": ["battery", "bess", "storage", "backup"], "a": "Our battery energy storage systems provide backup power and improve the return on your PV investment."}, {"k": ["genset", "diesel", "generator", "loadshedding"], "a": "PV-genset integration lets your plant run solar alongside diesel during load shedding."}, {"k": ["project", "projects", "evander", "attsolar", "track", "experience", "installed", "mwp"], "a": "We've installed 120+ MWp, including Pan African Resources' Evander Mines (27 MWp DC, 21.2 MW BESS) and ATTSolar (12.8 MWp DC, 11.8 MW AC)."}, {"k": ["finance", "financing", "funding", "ppa", "lease", "loan", "tax", "grant"], "a": "We facilitate funding through PPAs, lease-to-own and other structures, and advise on tax incentives and grants."}, {"k": ["mount", "mounting", "carport", "rooftop", "ground"], "a": "We engineer rooftop, ground-mount and solar carport structures."}, {"k": ["maintenance", "o&m", "om", "operations", "support"], "a": "We provide proactive operations & maintenance and after-sales support."}, {"k": ["who", "about", "company", "nuvo"], "a": "Nuvo Energy Africa is a renewable energy firm focused on utility-scale and C&I solar PV and battery storage, with project, cost and engineering management in-house."}, {"k": ["contact", "phone", "call", "email", "quote"], "a": "Call +27 87 255 2376 or email <a href=\"mailto:info@nuvoenergyafrica.com\">info@nuvoenergyafrica.com</a>."}], FALLBACK = "Our engineers can help with that. Call +27 87 255 2376 or email <a href=\"mailto:info@nuvoenergyafrica.com\">info@nuvoenergyafrica.com</a>.";
+  const win = document.getElementById('chatbot-window'), msgs = document.getElementById('chat-messages'), inp = document.getElementById('chat-input');
+  const toggle = open => { win.classList.toggle('open', open); document.body.classList.toggle('chat-open', open); document.getElementById('chatbot-label').style.display = open ? 'none' : ''; if (open) inp.focus(); };
+  document.getElementById('chatbot-btn').onclick = () => toggle(!win.classList.contains('open'));
+  document.getElementById('chatbot-label').onclick = () => toggle(true);
+  document.getElementById('chat-close').onclick = () => toggle(false);
+  const add = (who, text) => { const d = document.createElement('div'); d.className = 'chat-msg chat-' + who; if (who === 'user') d.textContent = text; else d.innerHTML = text; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; };
+  const answer = q => { const w = q.toLowerCase().split(/\W+/).filter(Boolean); let best = null, s = 0;
+    KB.forEach(k => { let n = 0; k.k.forEach(key => w.forEach(x => { if (x === key || (key.length > 3 && x.startsWith(key))) n += 2; })); if (n > s) { s = n; best = k; } });
+    return best ? best.a : FALLBACK; };
+  const send = q => { q = (q || inp.value).trim(); if (!q) return; add('user', q); inp.value = ''; setTimeout(() => add('bot', answer(q)), 500); };
+  document.getElementById('chat-send').onclick = () => send();
+  inp.addEventListener('keydown', e => { if (e.key === 'Enter') send(); });
+  document.querySelectorAll('.chat-chip').forEach(b => b.onclick = () => send(b.dataset.q));
+}
+</script>
+</body>
+</html>
